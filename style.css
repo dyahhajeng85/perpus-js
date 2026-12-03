@@ -1,0 +1,6 @@
+body {
+  background-color: #d191bb;
+}
+.table td, .table th {
+  vertical-align: middle;
+}
